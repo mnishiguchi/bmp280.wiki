@@ -4,7 +4,7 @@ Welcome to the bmp280 wiki!
 
 - Calc
   - a collection of pure functions (ideally)
-  - currently `raw_to_measurement`
+  - currently `raw_to_measurement` is not pure
 - Calibration
   - decode calibration (ideally)
   - raw_to_gas_resistance, heater_resistance_code and heater_duration_code should go somewhere else
