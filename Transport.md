@@ -13,6 +13,7 @@ iex> {:ok, <<res_heat_val, 170, _::2, res_heat_range::2, _::4, 74, rse>>} = BMP2
 {:ok, <<50, 170, 22, 74, 19>>}
 
 iex> {res_heat_val, res_heat_range, rse}
+{50, 1, 19}
 ```
 
 ```elixir
