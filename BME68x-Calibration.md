@@ -196,6 +196,75 @@ dev->calib.range_sw_err = ((int8_t)(coeff_array[BME68X_IDX_RANGE_SW_ERR] & BME68
 ```
 
 ```c
+    /*! Calibration coefficient for the humidity sensor */
+    uint16_t par_h1;
+
+    /*! Calibration coefficient for the humidity sensor */
+    uint16_t par_h2;
+
+    /*! Calibration coefficient for the humidity sensor */
+    int8_t par_h3;
+
+    /*! Calibration coefficient for the humidity sensor */
+    int8_t par_h4;
+
+    /*! Calibration coefficient for the humidity sensor */
+    int8_t par_h5;
+
+    /*! Calibration coefficient for the humidity sensor */
+    uint8_t par_h6;
+
+    /*! Calibration coefficient for the humidity sensor */
+    int8_t par_h7;
+
+    /*! Calibration coefficient for the gas sensor */
+    int8_t par_gh1;
+
+    /*! Calibration coefficient for the gas sensor */
+    int16_t par_gh2;
+
+    /*! Calibration coefficient for the gas sensor */
+    int8_t par_gh3;
+
+    /*! Calibration coefficient for the temperature sensor */
+    uint16_t par_t1;
+
+    /*! Calibration coefficient for the temperature sensor */
+    int16_t par_t2;
+
+    /*! Calibration coefficient for the temperature sensor */
+    int8_t par_t3;
+
+    /*! Calibration coefficient for the pressure sensor */
+    uint16_t par_p1;
+
+    /*! Calibration coefficient for the pressure sensor */
+    int16_t par_p2;
+
+    /*! Calibration coefficient for the pressure sensor */
+    int8_t par_p3;
+
+    /*! Calibration coefficient for the pressure sensor */
+    int16_t par_p4;
+
+    /*! Calibration coefficient for the pressure sensor */
+    int16_t par_p5;
+
+    /*! Calibration coefficient for the pressure sensor */
+    int8_t par_p6;
+
+    /*! Calibration coefficient for the pressure sensor */
+    int8_t par_p7;
+
+    /*! Calibration coefficient for the pressure sensor */
+    int16_t par_p8;
+
+    /*! Calibration coefficient for the pressure sensor */
+    int16_t par_p9;
+
+    /*! Calibration coefficient for the pressure sensor */
+    uint8_t par_p10;
+
 /*! Heater resistance range coefficient */
 uint8_t res_heat_range;
 
