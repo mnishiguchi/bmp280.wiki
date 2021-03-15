@@ -200,5 +200,5 @@ uint8_t res_heat_range;
 int8_t res_heat_val;
 
 /*! Gas resistance range switching error coefficient */
-int8_t range_s
+int8_t range_sw_err;
 ```
