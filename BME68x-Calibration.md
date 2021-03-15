@@ -138,7 +138,13 @@
 
 /* Coefficient range switching error position */
 #define BME68X_IDX_RANGE_SW_ERR                   (41)
+```
 
+## Data types
+
+https://github.com/BoschSensortec/BME68x-Sensor-API/blob/e104fe56e58dfdf4d827f1344587dba7cf45bb01/bme68x_defs.h#L771
+
+```c
 /* Temperature related coefficients */
 dev->calib.par_t1 =
     (uint16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_T1_MSB], coeff_array[BME68X_IDX_T1_LSB]));
@@ -187,10 +193,6 @@ dev->calib.res_heat_range = ((coeff_array[BME68X_IDX_RES_HEAT_RANGE] & BME68X_RH
 dev->calib.res_heat_val = (int8_t)coeff_array[BME68X_IDX_RES_HEAT_VAL];
 dev->calib.range_sw_err = ((int8_t)(coeff_array[BME68X_IDX_RANGE_SW_ERR] & BME68X_RSERROR_MSK)) / 16;
 ```
-
-## Data types
-
-https://github.com/BoschSensortec/BME68x-Sensor-API/blob/e104fe56e58dfdf4d827f1344587dba7cf45bb01/bme68x_defs.h#L771
 
 ```c
 /*! Heater resistance range coefficient */
