@@ -148,35 +148,35 @@
 ```c
 /* Temperature related coefficients */
 dev->calib.par_t1 =
-    (uint16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_T1_MSB], coeff_array[BME68X_IDX_T1_LSB]));
+(uint16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_T1_MSB], coeff_array[BME68X_IDX_T1_LSB]));
 dev->calib.par_t2 =
-    (int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_T2_MSB], coeff_array[BME68X_IDX_T2_LSB]));
+(int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_T2_MSB], coeff_array[BME68X_IDX_T2_LSB]));
 dev->calib.par_t3 = (int8_t)(coeff_array[BME68X_IDX_T3]);
 
 /* Pressure related coefficients */
 dev->calib.par_p1 =
-    (uint16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P1_MSB], coeff_array[BME68X_IDX_P1_LSB]));
+(uint16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P1_MSB], coeff_array[BME68X_IDX_P1_LSB]));
 dev->calib.par_p2 =
-    (int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P2_MSB], coeff_array[BME68X_IDX_P2_LSB]));
+(int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P2_MSB], coeff_array[BME68X_IDX_P2_LSB]));
 dev->calib.par_p3 = (int8_t)coeff_array[BME68X_IDX_P3];
 dev->calib.par_p4 =
-    (int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P4_MSB], coeff_array[BME68X_IDX_P4_LSB]));
+(int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P4_MSB], coeff_array[BME68X_IDX_P4_LSB]));
 dev->calib.par_p5 =
-    (int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P5_MSB], coeff_array[BME68X_IDX_P5_LSB]));
+(int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P5_MSB], coeff_array[BME68X_IDX_P5_LSB]));
 dev->calib.par_p6 = (int8_t)(coeff_array[BME68X_IDX_P6]);
 dev->calib.par_p7 = (int8_t)(coeff_array[BME68X_IDX_P7]);
 dev->calib.par_p8 =
-    (int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P8_MSB], coeff_array[BME68X_IDX_P8_LSB]));
+(int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P8_MSB], coeff_array[BME68X_IDX_P8_LSB]));
 dev->calib.par_p9 =
-    (int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P9_MSB], coeff_array[BME68X_IDX_P9_LSB]));
+(int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_P9_MSB], coeff_array[BME68X_IDX_P9_LSB]));
 dev->calib.par_p10 = (uint8_t)(coeff_array[BME68X_IDX_P10]);
 
 /* Humidity related coefficients */
 dev->calib.par_h1 =
-    (uint16_t)(((uint16_t)coeff_array[BME68X_IDX_H1_MSB] << 4) |
-                (coeff_array[BME68X_IDX_H1_LSB] & BME68X_BIT_H1_DATA_MSK));
+(uint16_t)(((uint16_t)coeff_array[BME68X_IDX_H1_MSB] << 4) |
+            (coeff_array[BME68X_IDX_H1_LSB] & BME68X_BIT_H1_DATA_MSK));
 dev->calib.par_h2 =
-    (uint16_t)(((uint16_t)coeff_array[BME68X_IDX_H2_MSB] << 4) | ((coeff_array[BME68X_IDX_H2_LSB]) >> 4));
+(uint16_t)(((uint16_t)coeff_array[BME68X_IDX_H2_MSB] << 4) | ((coeff_array[BME68X_IDX_H2_LSB]) >> 4));
 dev->calib.par_h3 = (int8_t)coeff_array[BME68X_IDX_H3];
 dev->calib.par_h4 = (int8_t)coeff_array[BME68X_IDX_H4];
 dev->calib.par_h5 = (int8_t)coeff_array[BME68X_IDX_H5];
@@ -186,7 +186,7 @@ dev->calib.par_h7 = (int8_t)coeff_array[BME68X_IDX_H7];
 /* Gas heater related coefficients */
 dev->calib.par_gh1 = (int8_t)coeff_array[BME68X_IDX_GH1];
 dev->calib.par_gh2 =
-    (int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_GH2_MSB], coeff_array[BME68X_IDX_GH2_LSB]));
+(int16_t)(BME68X_CONCAT_BYTES(coeff_array[BME68X_IDX_GH2_MSB], coeff_array[BME68X_IDX_GH2_LSB]));
 dev->calib.par_gh3 = (int8_t)coeff_array[BME68X_IDX_GH3];
 
 /* Other coefficients */
@@ -196,78 +196,78 @@ dev->calib.range_sw_err = ((int8_t)(coeff_array[BME68X_IDX_RANGE_SW_ERR] & BME68
 ```
 
 ```c
-    /*! Calibration coefficient for the humidity sensor */
-    uint16_t par_h1;
+/*! Calibration coefficient for the humidity sensor */
+uint16_t par_h1;
 
-    /*! Calibration coefficient for the humidity sensor */
-    uint16_t par_h2;
+/*! Calibration coefficient for the humidity sensor */
+uint16_t par_h2;
 
-    /*! Calibration coefficient for the humidity sensor */
-    int8_t par_h3;
+/*! Calibration coefficient for the humidity sensor */
+int8_t par_h3;
 
-    /*! Calibration coefficient for the humidity sensor */
-    int8_t par_h4;
+/*! Calibration coefficient for the humidity sensor */
+int8_t par_h4;
 
-    /*! Calibration coefficient for the humidity sensor */
-    int8_t par_h5;
+/*! Calibration coefficient for the humidity sensor */
+int8_t par_h5;
 
-    /*! Calibration coefficient for the humidity sensor */
-    uint8_t par_h6;
+/*! Calibration coefficient for the humidity sensor */
+uint8_t par_h6;
 
-    /*! Calibration coefficient for the humidity sensor */
-    int8_t par_h7;
+/*! Calibration coefficient for the humidity sensor */
+int8_t par_h7;
 
-    /*! Calibration coefficient for the gas sensor */
-    int8_t par_gh1;
+/*! Calibration coefficient for the gas sensor */
+int8_t par_gh1;
 
-    /*! Calibration coefficient for the gas sensor */
-    int16_t par_gh2;
+/*! Calibration coefficient for the gas sensor */
+int16_t par_gh2;
 
-    /*! Calibration coefficient for the gas sensor */
-    int8_t par_gh3;
+/*! Calibration coefficient for the gas sensor */
+int8_t par_gh3;
 
-    /*! Calibration coefficient for the temperature sensor */
-    uint16_t par_t1;
+/*! Calibration coefficient for the temperature sensor */
+uint16_t par_t1;
 
-    /*! Calibration coefficient for the temperature sensor */
-    int16_t par_t2;
+/*! Calibration coefficient for the temperature sensor */
+int16_t par_t2;
 
-    /*! Calibration coefficient for the temperature sensor */
-    int8_t par_t3;
+/*! Calibration coefficient for the temperature sensor */
+int8_t par_t3;
 
-    /*! Calibration coefficient for the pressure sensor */
-    uint16_t par_p1;
+/*! Calibration coefficient for the pressure sensor */
+uint16_t par_p1;
 
-    /*! Calibration coefficient for the pressure sensor */
-    int16_t par_p2;
+/*! Calibration coefficient for the pressure sensor */
+int16_t par_p2;
 
-    /*! Calibration coefficient for the pressure sensor */
-    int8_t par_p3;
+/*! Calibration coefficient for the pressure sensor */
+int8_t par_p3;
 
-    /*! Calibration coefficient for the pressure sensor */
-    int16_t par_p4;
+/*! Calibration coefficient for the pressure sensor */
+int16_t par_p4;
 
-    /*! Calibration coefficient for the pressure sensor */
-    int16_t par_p5;
+/*! Calibration coefficient for the pressure sensor */
+int16_t par_p5;
 
-    /*! Calibration coefficient for the pressure sensor */
-    int8_t par_p6;
+/*! Calibration coefficient for the pressure sensor */
+int8_t par_p6;
 
-    /*! Calibration coefficient for the pressure sensor */
-    int8_t par_p7;
+/*! Calibration coefficient for the pressure sensor */
+int8_t par_p7;
 
-    /*! Calibration coefficient for the pressure sensor */
-    int16_t par_p8;
+/*! Calibration coefficient for the pressure sensor */
+int16_t par_p8;
 
-    /*! Calibration coefficient for the pressure sensor */
-    int16_t par_p9;
+/*! Calibration coefficient for the pressure sensor */
+int16_t par_p9;
 
-    /*! Calibration coefficient for the pressure sensor */
-    uint8_t par_p10;
+/*! Calibration coefficient for the pressure sensor */
+uint8_t par_p10;
 
 /*! Heater resistance range coefficient */
 uint8_t res_heat_range;
-
+a
 /*! Heater resistance value coefficient */
 int8_t res_heat_val;
 
