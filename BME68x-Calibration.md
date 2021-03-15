@@ -142,7 +142,8 @@
 
 ## Data types
 
-https://github.com/BoschSensortec/BME68x-Sensor-API/blob/e104fe56e58dfdf4d827f1344587dba7cf45bb01/bme68x_defs.h#L771
+- https://github.com/BoschSensortec/BME68x-Sensor-API/blob/e104fe56e58dfdf4d827f1344587dba7cf45bb01/bme68x.c#L1642
+- https://github.com/BoschSensortec/BME68x-Sensor-API/blob/e104fe56e58dfdf4d827f1344587dba7cf45bb01/bme68x_defs.h#L771
 
 ```c
 /* Temperature related coefficients */
