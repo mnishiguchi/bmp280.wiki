@@ -32,3 +32,17 @@ iex> {:ok, <<rse>>} = BMP280.Transport.read(transport, 0x04, 1)
 iex> {res_heat_val, res_heat_range, rse}
 {50, 1, 19}
 ```
+
+## How to soft reset
+
+```elixir
+iex> sensor_pid =  Worker.get_state.sensor_pid
+#PID<0.1456.0>
+
+iex> transport = :sys.get_state(sensor_pid).transport
+%BMP280.Transport{address: 119, i2c: #Reference<0.2828383112.268828683.4236>}
+
+
+iex> BMP280.Transport.write(transport, 0xE0, <<0xB6>>)
+:ok
+```
