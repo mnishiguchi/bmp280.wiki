@@ -55,7 +55,7 @@ alias BMP280.{BME680Calibration, BME680Comm, Transport}
 {:ok, transport} = Transport.open("i2c-1", 0x77)
 
 {:ok, cal_binary} = BME680Comm.read_calibration(transport)
-{:ok, calibrarion} = BME680Calibration.from_binary(cal_binary)
+BME680Calibration.from_binary(cal_binary)
 
-{:ok, raw_samples} = BME680Comm.read_raw_samples(transport)
+BME680Comm.read_raw_samples(transport)
 ```
